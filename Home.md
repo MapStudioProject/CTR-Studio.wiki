@@ -1,0 +1,8 @@
+Welcome to the CTR-Studio wiki!
+
+This tool is an editor for .bcres and .bch binary formats used by many 3DS games.
+
+Guides:
+- Model Editing
+- Texture Editing
+- Animation Editing
