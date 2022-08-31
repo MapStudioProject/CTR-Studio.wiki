@@ -37,9 +37,9 @@ Each type will have varying results. **Rgba8** will give out uncompressed result
 
 | Format| Info|
 | ------------- | ------------- |
-| RGBA8 | No loss in quality. Supports alpha.  |
-| RGB8 | No loss in quality. Does not support alpha.  |
-| RGB565 | Better results than rgb555 with fairly good results.  |
+| RGBA8 | No loss in quality. Supports alpha. Very big file size. |
+| RGB8 | No loss in quality. Does not support alpha. Very big file size. |
+| RGB565 | Better results than rgb555.  |
 | RGB555_1 | Better results than rgba4.  |
 | RGBA_4 | Half the size of rgba8. May give varying results.  |
 | HiLO8| Red Green channel format. May be ideal for normal maps or something that does not need the blue channel. |
