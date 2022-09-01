@@ -30,8 +30,8 @@ Each type will have varying results. **Rgba8** will give out uncompressed result
 
 | Format| Info | Supports Alpha |
 | ------------- | ------------- | ------------- |
-| ETC1 | Compressed. Best file size. | :white_check_mark:  |
-| ETC1_A1 | Compressed. Great file size. | :x: |
+| ETC1 | Compressed. Best file size. | :x:   |
+| ETC1_A1 | Compressed. Great file size. | :white_check_mark: |
 
 ### Uncompressed Types:
 
