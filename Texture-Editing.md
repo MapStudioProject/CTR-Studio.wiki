@@ -30,28 +30,28 @@ Each type will have varying results. **Rgba8** will give out uncompressed result
 
 | Format| Info | Supports Alpha |
 | ------------- | ------------- | ------------- |
-| ETC1 | Compressed. Best file size. | - [x] |
-| ETC1_A1 | Compressed. Great file size. | - [ ] |
+| ETC1 | Compressed. Best file size. | :white_check_mark:  |
+| ETC1_A1 | Compressed. Great file size. | :x: |
 
 ### Uncompressed Types:
 
 | Format| Info | Supports Alpha |
 | ------------- | ------------- | ------------- |
-| RGBA8 | No loss in quality. Very big file size. | -[x] |
-| RGB8 | No loss in quality.  Very big file size. | -[ ] |
-| RGB565 | Better results than rgb555.   | -[ ] |
-| RGB555_1 | Better results than rgba4.  | -[ ] |
-| RGBA_4 | Half the size of rgba8. May give varying results.  | -[x] |
-| HiLO8| Red Green channel format. May be ideal for normal maps or something that does not need the blue channel. | -[ ] |
+| RGBA8 | No loss in quality. Very big file size. | :white_check_mark:  |
+| RGB8 | No loss in quality.  Very big file size. | :x:|
+| RGB565 | Better results than rgb555.   | :x: |
+| RGB555_1 | Better results than rgba4.  | :x: |
+| RGBA_4 | Half the size of rgba8. May give varying results.  | :white_check_mark:  |
+| HiLO8| Red Green channel format. | :x: |
 
 ### Grayscale Types:
 
 | Format| Info | Supports Alpha |
 | ------------- | ------------- | ------------- |
-| LA8 |  | -[x] |
-| L8 |   | -[ ] |
-| LA4 |  | -[x] |
-| L4 |   | -[ ] |
-| A4 |   | -[x] |
-| A8 |   | -[x] |
+| LA8 |  | :white_check_mark: |
+| L8 |   | :x: |
+| LA4 |  | :white_check_mark:  |
+| L4 |   | :x: |
+| A4 |   | :white_check_mark: |
+| A8 |   | :white_check_mark:  |
 
