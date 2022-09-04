@@ -14,6 +14,18 @@ This guide will be split into 5 parts.
 * LUT editing (Lighting gradients that configure specular/fresnel lighting)
 * Combiner UI (combines everything together)
 
+## General 
+
+You can save the material as a preset (gets saved to tool directory) for easy reuse.
+
+![image](https://user-images.githubusercontent.com/13475262/188334466-a47087b2-c0e5-45c2-91f4-eef7ef5311b0.png)
+
+The top of the material editor includes material name and option to use fragment lighting.
+
+![image](https://user-images.githubusercontent.com/13475262/188334485-e0163867-f8c5-48ad-aca9-4a3b9d7d881b.png)
+
+Fragment lighting must be enabled for combiners that use pixel/specular lighting!
+
 ## Info
 
 ![image](https://user-images.githubusercontent.com/13475262/188328483-79c51589-53f5-42af-8d4b-6324598be9cf.png)
