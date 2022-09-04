@@ -26,6 +26,10 @@ To select or change the texture, you can click this button. It will give you a l
 
 ![image](https://user-images.githubusercontent.com/13475262/188327442-8b56a6b5-134e-4aa5-a54f-085d1d4f25c2.png)
 
+To see the image better, you can resize the window from the bottom.
+
+![image](https://user-images.githubusercontent.com/13475262/188328081-732e07dc-cdda-476e-b7cc-93c8a34b98ad.png)
+
 ### Wrap Modes (Mirror, Repeat)
 
 ### UV Config
