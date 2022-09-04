@@ -8,11 +8,11 @@ This is the example of a very simple material. PixelL is shading/lighting. It mu
 
 This guide will be split into 5 parts.
 
-* - Texture Maps (configures what textures to use)
-* - Colors (configures emission, ambient and specular colors)
-* - Render State (transparency toggling)
-* - LUT editing (Lighting gradients that configure specular/fresnel lighting)
-* - Combiner UI (combines everything together)
+* Texture Maps (configures what textures to use)
+* Colors (configures emission, ambient and specular colors)
+* Render State (transparency toggling)
+* LUT editing (Lighting gradients that configure specular/fresnel lighting)
+* Combiner UI (combines everything together)
 
 ## Info
 
@@ -61,13 +61,13 @@ Simply controls the scale, rotation and translation of the UVs. The transform me
 
 This mode is how the image should be displayed from a distance. 
 
-* - Linear : Blurry but looks more natural, less pixelated
-* - Nearest : Pixel perfect. Ideal for sprites.
+* Linear : Blurry but looks more natural, less pixelated
+* Nearest : Pixel perfect. Ideal for sprites.
 
 **Make sure to use the mipmap option for min filter to use mipmaps.**
 
-* - Min LOD : The mip to display. This should be 0.
-* - LOD Bias : Adjusts the level of detail changing from a distance. Negative can be sharper, positive can be more blurry.
+* Min LOD : The mip to display. This should be 0.
+* LOD Bias : Adjusts the level of detail changing from a distance. Negative can be sharper, positive can be more blurry.
 
 ### Tex Coord IDs
 
@@ -182,4 +182,16 @@ The LUT intensity.
 This setting determines to use the normals from the model to affect the specular 0/1 light.
 
 ![image](https://user-images.githubusercontent.com/13475262/188329098-2c0b7931-1b45-43c3-bee6-7cefcb27811a.png)
+
+## Combiners
+
+### Inputs
+
+| Icon | Type | Info | Preview |
+| ------------- | ------------- | ------------- | ------------- |
+| ![image](https://user-images.githubusercontent.com/13475262/188329890-fb4657d8-8df7-4795-995b-6ac2314efd82.png) | SpecL | Controls specular lighting configured by LUTs and specular colors.  | ![image](https://user-images.githubusercontent.com/13475262/188330117-aa5ade38-b8b0-4383-8a95-c6f22b26c168.png) |
+| ![FragmentPrimaryCombinerSource](https://user-images.githubusercontent.com/13475262/188329983-2e2adb96-58b1-4cb2-8c38-b9a9d8533ec7.png) | PixelL | Controls shading along with using diffuse,ambient and emissive colors.  | ![image](https://user-images.githubusercontent.com/13475262/188330128-1f8917f3-3999-4195-8c82-e93d8dfc2969.png) |
+| ![image](https://user-images.githubusercontent.com/13475262/188330196-975b2d08-d9c6-4bc9-8e7a-3695c7c04478.png) | PrevStage | Uses the last stage on top of the current one.| |
+| ![image](https://user-images.githubusercontent.com/13475262/188330237-5f569e73-11f1-4d36-bafb-b34da6dba48f.png) | PrevBuffer| Uses the last stage with **Update Buffer** checked. Else it uses a fixed color. | |
+
 
