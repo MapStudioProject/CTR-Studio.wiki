@@ -194,4 +194,8 @@ This setting determines to use the normals from the model to affect the specular
 | ![image](https://user-images.githubusercontent.com/13475262/188330196-975b2d08-d9c6-4bc9-8e7a-3695c7c04478.png) | PrevStage | Uses the last stage on top of the current one.| |
 | ![image](https://user-images.githubusercontent.com/13475262/188330237-5f569e73-11f1-4d36-bafb-b34da6dba48f.png) | PrevBuffer| Uses the last stage with **Update Buffer** checked. Else it uses a fixed color. | |
 
+| ![image](https://user-images.githubusercontent.com/13475262/188331261-96b90e9b-5b4e-44df-a96c-450c6315e1b5.png) | Textures 0 - 2 | Select the first, second or third texture maps. | |
+
+| ![image](https://user-images.githubusercontent.com/13475262/188331338-ef341bab-6d33-496b-8954-0e0498c1c1cd.png)
+ | Constant| Selects a specified color. | |
 
