@@ -18,6 +18,22 @@ The top of the material editor includes material name and option to use fragment
 
 Fragment lighting must be enabled for combiners that use pixel/specular lighting!
 
+### Copy Paste
+
+You can copy/paste individual materials to clipboard from the right click menu.
+
+![image](https://user-images.githubusercontent.com/13475262/188337198-5d273bf1-59d2-464d-81ff-01fb2f8411ab.png)
+
+![image](https://user-images.githubusercontent.com/13475262/188337214-1b8f66b3-c893-4bc9-a7d8-bf367020895e.png)
+
+### Export/Replace
+
+Materials can be exported/replaced as .json from the right click menu.
+
+![image](https://user-images.githubusercontent.com/13475262/188337263-a931e39a-38cf-4a46-8fe1-b16e1d27de72.png)
+
+These can be edited in a text editor.
+
 ## Info
 
 ![image](https://user-images.githubusercontent.com/13475262/188328483-79c51589-53f5-42af-8d4b-6324598be9cf.png)
