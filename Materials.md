@@ -22,7 +22,7 @@ Fragment lighting must be enabled for combiners that use pixel/specular lighting
 
 ![image](https://user-images.githubusercontent.com/13475262/188328483-79c51589-53f5-42af-8d4b-6324598be9cf.png)
 
-Face Culling - Controls what face to hide. Hides the back face by default. Set to *Never* to show both faces.
+Face Culling - Controls what face to hide. Hides the back face by default. Set to **Never** to show both faces.
 
 Enable Fog - Uses fog if the game supports loading them for the model.
 Light Set - Determines what light ID to use. The lights are handled game specific. MK7 for example has a seperate light file for tracks.
