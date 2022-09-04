@@ -186,7 +186,7 @@ This setting determines to use the normals from the model to affect the specular
 ## Combiners
 
 These combine everything together, similar to shader nodes or tev stages used on Wii/Gamecube. 
-There is up to 5 stages. Each stage has a function to multiply/add/subtract/mix different inputs.
+There is up to 6 stages. Each stage has a function to multiply/add/subtract/mix different inputs.
 Inputs include lighting, shading, textures, and previous stages. 
 
 ### Stages
