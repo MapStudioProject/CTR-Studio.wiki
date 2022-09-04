@@ -163,7 +163,7 @@ If the option is grayed out, configure the layer config.
 
 Switch to different presets until the options enabled are what you want. **Keep in mind the bottom most are performance intensive**
 
-Next select the LUT you want to use. If you want to add them, refer to **this guide.**
+Next select the LUT you want to use. If you want to add them, refer to [this guide.](https://github.com/MapStudioProject/CTR-Studio/wiki/LUT-Creation)
 
 ![image](https://user-images.githubusercontent.com/13475262/188329452-5db314e6-6601-49e6-b0d1-0eab39b59c95.png)
 
