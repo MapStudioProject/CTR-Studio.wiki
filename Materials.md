@@ -185,15 +185,24 @@ This setting determines to use the normals from the model to affect the specular
 
 ## Combiners
 
+These combine everything together, similar to shader nodes or tev stages used on Wii/Gamecube. 
+There is up to 5 stages. Each stage has a function to multiply/add/subtract/mix different inputs.
+Inputs include lighting, shading, textures, and previous stages. 
+
 ### Inputs
 
 | Icon | Type | Info | Preview |
 | ------------- | ------------- | ------------- | ------------- |
 | ![image](https://user-images.githubusercontent.com/13475262/188329890-fb4657d8-8df7-4795-995b-6ac2314efd82.png) | SpecL | Controls specular lighting configured by LUTs and specular colors.  | ![image](https://user-images.githubusercontent.com/13475262/188330117-aa5ade38-b8b0-4383-8a95-c6f22b26c168.png) |
-| ![FragmentPrimaryCombinerSource](https://user-images.githubusercontent.com/13475262/188329983-2e2adb96-58b1-4cb2-8c38-b9a9d8533ec7.png) | PixelL | Controls shading along with using diffuse,ambient and emissive colors.  | ![image](https://user-images.githubusercontent.com/13475262/188330128-1f8917f3-3999-4195-8c82-e93d8dfc2969.png) |
+| ![FragmentPrimaryCombinerSource](https://user-images.githubusercontent.com/13475262/188329983-2e2adb96-58b1-4cb2-8c38-b9a9d8533ec7.png) | PixelL | Controls shading along with using diffuse, ambient and emissive colors.  | ![image](https://user-images.githubusercontent.com/13475262/188330128-1f8917f3-3999-4195-8c82-e93d8dfc2969.png) |
 | ![VertexCombinerSource](https://user-images.githubusercontent.com/13475262/188331429-df448f51-64e7-4021-9fbe-872fb3d8a26f.png) | VertexL | Controls vertex color/alpha. Games with custom vertex shaders may use this for custom effects.  | ![image](https://user-images.githubusercontent.com/13475262/188331477-97a022b9-acfc-4a06-bee3-57a01a84449a.png) |
 | ![image](https://user-images.githubusercontent.com/13475262/188330196-975b2d08-d9c6-4bc9-8e7a-3695c7c04478.png) | PrevStage | Uses the last stage on top of the current one.| |
 | ![image](https://user-images.githubusercontent.com/13475262/188330237-5f569e73-11f1-4d36-bafb-b34da6dba48f.png) | PrevBuffer| Uses the last stage with **Update Buffer** checked. Else it uses a fixed color. | |
 | ![image](https://user-images.githubusercontent.com/13475262/188331261-96b90e9b-5b4e-44df-a96c-450c6315e1b5.png) | Tex0 - Tex2 | Select the first, second or third texture maps. | |
 | ![image](https://user-images.githubusercontent.com/13475262/188331338-ef341bab-6d33-496b-8954-0e0498c1c1cd.png) | Constant | Selects a specified color. | |
 
+### Channel Component
+
+![image](https://user-images.githubusercontent.com/13475262/188332119-ec7b55ce-e5c3-42d4-bde5-c652ff0b0e62.png)
+
+Color is made up of red, green and alpha channels. You can switch between red, green, blue and alpha (transparent) channels.
