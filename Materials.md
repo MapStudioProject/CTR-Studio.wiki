@@ -30,9 +30,17 @@ To select or change the texture, you can click this button. It will give you a l
 
 ### UV Config
 
+![image](https://user-images.githubusercontent.com/13475262/188328196-062ffedb-89b9-42a2-9e0b-604a6d45b252.png)
+
+Mapping Type - Controls how to display the texture onto the model. UV Coordinates is default. Projection map and other types can do more fancy effects but may not display in the 3D view currently.
+
+UV Layer - Determines what UV layer to use. Some games use the second one for shadow maps so you can have one UV for base texture, second for shadows.
+
 ### Transforming
 
+![image](https://user-images.githubusercontent.com/13475262/188328157-44bb0d11-fe56-4fa9-a0d7-f0b5fa814f8d.png)
 
+Simply controls the scale, rotation and translation of the UVs. The transform method is based on different 3D programs.
 
 ### Filtering
 
@@ -47,6 +55,12 @@ This mode is how the image should be displayed from a distance.
 
 - Min LOD : The mip to display. This should be 0.
 - LOD Bias : Adjusts the level of detail changing from a distance. Negative can be sharper, positive can be more blurry.
+
+### Tex Coord IDs
+
+![image](https://user-images.githubusercontent.com/13475262/188328288-03a02bbd-1bf8-4a03-8e3a-82b5e3134b2d.png)
+
+Simply configures what set of texture coordinates to use. 0 1 2 0 uses the first 3 texture coordinates. Other types will share the second and third coordinate set to help save on performance. 
 
 ### Tips
 
