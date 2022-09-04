@@ -116,11 +116,16 @@ These are look up tables used for configuring lighting.
 
 ![image](https://user-images.githubusercontent.com/13475262/188328771-edb0e616-3b8b-4b6d-9ec8-6d4af422ece7.png)
 
-These can be somewhat difficult to explain so you may want to play around with it. Many games will load the LUTs outside the file. You can load external LUTs from other bcres/bch by putting them in the LUTs folder of the program.
+### Previewing
 
-![image](https://user-images.githubusercontent.com/13475262/188328805-2d08734b-a949-479a-ac88-dd4e9b6a85c7.png)
+Many games will load the LUTs outside the file so if you are trying to preview them in MK7 or SM3DL, those are in seperate files. You can load external LUTs from other bcres/bch by putting them in the LUTs folder of the program.
 
-To get a good view of how these look, you can switch to **Specular** debug shading mode to view the specular directly.
+MK7 LUTs - **Common.szs\DFD3F577.bcres**
+SM3DL LUTs - **ObjectData\Shader.szs\Shader.bcsdr**
+
+![image](https://user-images.githubusercontent.com/13475262/188329721-16c79c75-1ddf-453f-ae26-d2ad04dc0502.png)
+
+To get a good view of how these look, you can switch to **Specular** debug shading mode to view the specular directly. 
 
 ![image](https://user-images.githubusercontent.com/13475262/188328860-08cfece7-b941-4f7d-9cbd-822cc341a0ab.png)
 
