@@ -85,9 +85,9 @@ To see the image better, you can resize the window from the bottom.
 
 ![image](https://user-images.githubusercontent.com/13475262/188328566-b7a39fcc-6107-4cd2-8a67-538d82f7b421.png)
 
-Diffuse Color - The color of diffuse lighting *Pixel Lighting in combiner must be used*
-Emission Color - The color of emissive lighting *Pixel Lighting in combiner must be used*
-Ambient Color - The color of ambient lighting *Pixel Lighting in combiner must be used*
+Diffuse Color - The color of diffuse lighting **Pixel Lighting in combiner must be used**
+Emission Color - The color of emissive lighting **Pixel Lighting in combiner must be used**
+Ambient Color - The color of ambient lighting **Pixel Lighting in combiner must be used**
 
 Specular Color 0 - The color of specular 0 lighting *Specular Lighting in combiner must be used*
 Specular Color 1 - The color of specular 1 lighting *Specular Lighting in combiner must be used*
@@ -120,8 +120,61 @@ These can be somewhat difficult to explain so you may want to play around with i
 
 ![image](https://user-images.githubusercontent.com/13475262/188328805-2d08734b-a949-479a-ac88-dd4e9b6a85c7.png)
 
-To get a good view of how these look, you can switch to *specular* debug shading mode to view the specular directly.
+To get a good view of how these look, you can switch to **Specular** debug shading mode to view the specular directly.
 
 ![image](https://user-images.githubusercontent.com/13475262/188328860-08cfece7-b941-4f7d-9cbd-822cc341a0ab.png)
 
 Here we can see the lighting being used all around this model aside from that darkened spot. The light is represented up to 180 degrees.
+
+![image](https://user-images.githubusercontent.com/13475262/188329014-a0446ad8-c929-426b-9289-eda6677fc9b3.png)
+
+### Types
+
+#### Distribution Specular 0/1
+
+This is the primary way specular effects are handled. Specular 1 being like an optional layer of specular to add on.
+
+#### Reflect RGB
+
+Extra layer of specular with 3 optional channels.
+
+#### Fresnel
+
+Gives fresnel lighting.
+
+### Using LUTs
+
+You need to checkmark the LUT you want to use.
+
+![image](https://user-images.githubusercontent.com/13475262/188329429-28a64c79-dd13-4f63-86d6-8947c35e7fa4.png)
+
+If the option is grayed out, configure the layer config.
+
+![image](https://user-images.githubusercontent.com/13475262/188329365-b296b912-3028-41b0-89f7-3f8368f504e6.png)
+
+Switch to different presets until the options enabled are what you want. **Keep in mind the bottom most are performance intensive**
+
+Next select the LUT you want to use. If you want to add them, refer to **this guide.**
+
+![image](https://user-images.githubusercontent.com/13475262/188329452-5db314e6-6601-49e6-b0d1-0eab39b59c95.png)
+
+Next select your LUT. Configure the other options if wanted.
+
+### Input
+
+![image](https://user-images.githubusercontent.com/13475262/188329272-397281e9-e99b-4277-81bd-c4f1e6d18a3c.png)
+
+Determines the lighting model to use on the LUT. Phong or blinn phong is best used. Use fixed lighting for certain effects like cell shading or fresnel if desired. 
+
+### Scale
+
+![image](https://user-images.githubusercontent.com/13475262/188329319-6eb77ede-5379-4afb-b212-33a351601fac.png)
+
+The LUT intensity.
+
+### Geometric Factor
+
+This setting determines to use the normals from the model to affect the specular 0/1 light.
+
+![image](https://user-images.githubusercontent.com/13475262/188329098-2c0b7931-1b45-43c3-bee6-7cefcb27811a.png)
+
