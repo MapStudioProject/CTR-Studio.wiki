@@ -189,6 +189,23 @@ These combine everything together, similar to shader nodes or tev stages used on
 There is up to 5 stages. Each stage has a function to multiply/add/subtract/mix different inputs.
 Inputs include lighting, shading, textures, and previous stages. 
 
+### Stages
+
+![image](https://user-images.githubusercontent.com/13475262/188334011-8b35cf6c-25f8-4c47-a8f4-7c6d47e7cf7a.png)
+
+A stage stores a set of inputs **A**, **B** and **C** which get used in a function. These inputs range from textures, shading, lighting and colors.
+This example I multiply texture times the model shading. 
+
+A stage combines multiple functions togeter.
+
+![image](https://user-images.githubusercontent.com/13475262/188334161-29415f70-c08b-46be-8c3f-f565bff7f69d.png)
+
+Here I added a stage. Put the last stage (one above it) as an input, then multipled by constant color 5.
+
+You can add stages with **Add Stage** at the bottom.
+
+![image](https://user-images.githubusercontent.com/13475262/188334194-b533dd42-4770-4ec5-be19-f46272582d92.png)
+
 ### Inputs
 
 | Icon | Type | Info | Preview |
@@ -200,6 +217,18 @@ Inputs include lighting, shading, textures, and previous stages.
 | ![image](https://user-images.githubusercontent.com/13475262/188330237-5f569e73-11f1-4d36-bafb-b34da6dba48f.png) | PrevBuffer| Uses the last stage with **Update Buffer** checked. Else it uses a fixed color. | |
 | ![image](https://user-images.githubusercontent.com/13475262/188331261-96b90e9b-5b4e-44df-a96c-450c6315e1b5.png) | Tex0 - Tex2 | Select the first, second or third texture maps. | |
 | ![image](https://user-images.githubusercontent.com/13475262/188331338-ef341bab-6d33-496b-8954-0e0498c1c1cd.png) | Constant | Selects a specified color. | |
+
+### Functions
+
+![image](https://user-images.githubusercontent.com/13475262/188334231-e6241bed-e758-4dcc-ad51-10c7815422a6.png)
+
+Here you can use various functions to compute your material. A/B/C being the input values you can configure.
+
+### Update Buffer
+
+This is a feature that allows you to save the previous stage to use later.
+
+![image](https://user-images.githubusercontent.com/13475262/188334358-c989dafe-63d2-4c68-ab4a-a80b376b03de.png)
 
 ### Channel Component
 
