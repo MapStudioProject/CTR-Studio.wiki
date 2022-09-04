@@ -60,7 +60,7 @@ This mode is how the image should be displayed from a distance.
 
 ![image](https://user-images.githubusercontent.com/13475262/188328288-03a02bbd-1bf8-4a03-8e3a-82b5e3134b2d.png)
 
-Simply configures what set of texture coordinates to use. 0 1 2 0 uses the first 3 texture coordinates. Other types will share the second and third coordinate set to help save on performance. 
+Simply configures what set of texture coordinates to use. 0 1 2 0 uses the first 3 texture coordinates. Other types will share the second and third coordinate set to help save on performance. This shouldn't be requried to edit unless a texture doesn't use the normal 0 1 2 0 type and you need a unique third UV. 
 
 ### Tips
 
