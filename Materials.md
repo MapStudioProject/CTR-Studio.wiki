@@ -14,6 +14,15 @@ This guide will be split into 5 parts.
 - LUT editing (Lighting gradients that configure specular/fresnel lighting)
 - Combiner UI (combines everything together)
 
+## Info
+
+![image](https://user-images.githubusercontent.com/13475262/188328483-79c51589-53f5-42af-8d4b-6324598be9cf.png)
+
+Face Culling - Controls what face to hide. Hides the back face by default. Set to *Never* to show both faces.
+
+Enable Fog - Uses fog if the game supports loading them for the model.
+Light Set - Determines what light ID to use. The lights are handled game specific. MK7 for example has a seperate light file for tracks.
+
 ## Texture Maps
 
 ![image](https://user-images.githubusercontent.com/13475262/188327351-01be2e9c-4a30-477b-a7dc-67ecea8f2375.png)
@@ -71,3 +80,48 @@ Simply configures what set of texture coordinates to use. 0 1 2 0 uses the first
 To see the image better, you can resize the window from the bottom.
 
 ![image](https://user-images.githubusercontent.com/13475262/188328081-732e07dc-cdda-476e-b7cc-93c8a34b98ad.png)
+
+## Colors
+
+![image](https://user-images.githubusercontent.com/13475262/188328566-b7a39fcc-6107-4cd2-8a67-538d82f7b421.png)
+
+Diffuse Color - The color of diffuse lighting *Pixel Lighting in combiner must be used*
+Emission Color - The color of emissive lighting *Pixel Lighting in combiner must be used*
+Ambient Color - The color of ambient lighting *Pixel Lighting in combiner must be used*
+
+Specular Color 0 - The color of specular 0 lighting *Specular Lighting in combiner must be used*
+Specular Color 1 - The color of specular 1 lighting *Specular Lighting in combiner must be used*
+
+Constant Colors - Colors configured with the combiner. These can be adjusted inside the combiner UI.
+
+Blend Color - Color optionally used based on render state blend settings.
+
+## Render State
+
+![image](https://user-images.githubusercontent.com/13475262/188328670-5764686e-8c7e-445a-9f03-c8295025662a.png)
+
+Configures how to render effects like blending and depth.
+
+You shouldn't need to edit most of this data as you can use the presets.
+
+![image](https://user-images.githubusercontent.com/13475262/188328703-f7af1d29-0d44-48a8-b47a-e59196749976.png)
+
+Opaque - Non transparent.
+Transparent - Supports transparency but not see through.
+Translucent - Can be seen through.
+
+## LUTs
+
+These are look up tables used for configuring lighting.
+
+![image](https://user-images.githubusercontent.com/13475262/188328771-edb0e616-3b8b-4b6d-9ec8-6d4af422ece7.png)
+
+These can be somewhat difficult to explain so you may want to play around with it. Many games will load the LUTs outside the file. You can load external LUTs from other bcres/bch by putting them in the LUTs folder of the program.
+
+![image](https://user-images.githubusercontent.com/13475262/188328805-2d08734b-a949-479a-ac88-dd4e9b6a85c7.png)
+
+To get a good view of how these look, you can switch to *specular* debug shading mode to view the specular directly.
+
+![image](https://user-images.githubusercontent.com/13475262/188328860-08cfece7-b941-4f7d-9cbd-822cc341a0ab.png)
+
+Here we can see the lighting being used all around this model aside from that darkened spot. The light is represented up to 180 degrees.
