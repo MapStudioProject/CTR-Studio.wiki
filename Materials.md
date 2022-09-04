@@ -8,11 +8,11 @@ This is the example of a very simple material. PixelL is shading/lighting. It mu
 
 This guide will be split into 5 parts.
 
-- Texture Maps (configures what textures to use)
-- Colors (configures emission, ambient and specular colors)
-- Render State (transparency toggling)
-- LUT editing (Lighting gradients that configure specular/fresnel lighting)
-- Combiner UI (combines everything together)
+* - Texture Maps (configures what textures to use)
+* - Colors (configures emission, ambient and specular colors)
+* - Render State (transparency toggling)
+* - LUT editing (Lighting gradients that configure specular/fresnel lighting)
+* - Combiner UI (combines everything together)
 
 ## Info
 
@@ -61,13 +61,13 @@ Simply controls the scale, rotation and translation of the UVs. The transform me
 
 This mode is how the image should be displayed from a distance. 
 
-- Linear : Blurry but looks more natural, less pixelated
-- Nearest : Pixel perfect. Ideal for sprites.
+* - Linear : Blurry but looks more natural, less pixelated
+* - Nearest : Pixel perfect. Ideal for sprites.
 
 **Make sure to use the mipmap option for min filter to use mipmaps.**
 
-- Min LOD : The mip to display. This should be 0.
-- LOD Bias : Adjusts the level of detail changing from a distance. Negative can be sharper, positive can be more blurry.
+* - Min LOD : The mip to display. This should be 0.
+* - LOD Bias : Adjusts the level of detail changing from a distance. Negative can be sharper, positive can be more blurry.
 
 ### Tex Coord IDs
 
@@ -85,16 +85,16 @@ To see the image better, you can resize the window from the bottom.
 
 ![image](https://user-images.githubusercontent.com/13475262/188328566-b7a39fcc-6107-4cd2-8a67-538d82f7b421.png)
 
-Diffuse Color - The color of diffuse lighting **Pixel Lighting in combiner must be used**
-Emission Color - The color of emissive lighting **Pixel Lighting in combiner must be used**
-Ambient Color - The color of ambient lighting **Pixel Lighting in combiner must be used**
+* Diffuse Color - The color of diffuse lighting **Pixel Lighting in combiner must be used**
+* Emission Color - The color of emissive lighting **Pixel Lighting in combiner must be used**
+* Ambient Color - The color of ambient lighting **Pixel Lighting in combiner must be used**
 
-Specular Color 0 - The color of specular 0 lighting *Specular Lighting in combiner must be used*
-Specular Color 1 - The color of specular 1 lighting *Specular Lighting in combiner must be used*
+* Specular Color 0 - The color of specular 0 lighting *Specular Lighting in combiner must be used*
+* Specular Color 1 - The color of specular 1 lighting *Specular Lighting in combiner must be used*
 
-Constant Colors - Colors configured with the combiner. These can be adjusted inside the combiner UI.
+* Constant Colors - Colors configured with the combiner. These can be adjusted inside the combiner UI.
 
-Blend Color - Color optionally used based on render state blend settings.
+* Blend Color - Color optionally used based on render state blend settings.
 
 ## Render State
 
@@ -106,9 +106,9 @@ You shouldn't need to edit most of this data as you can use the presets.
 
 ![image](https://user-images.githubusercontent.com/13475262/188328703-f7af1d29-0d44-48a8-b47a-e59196749976.png)
 
-Opaque - Non transparent.
-Transparent - Supports transparency but not see through.
-Translucent - Can be seen through.
+* Opaque - Non transparent.
+* Transparent - Supports transparency but not see through.
+* Translucent - Can be seen through.
 
 ## LUTs
 
@@ -120,8 +120,8 @@ These are look up tables used for configuring lighting.
 
 Many games will load the LUTs outside the file so if you are trying to preview them in MK7 or SM3DL, those are in seperate files. You can load external LUTs from other bcres/bch by putting them in the LUTs folder of the program.
 
-MK7 LUTs - **Common.szs\DFD3F577.bcres**
-SM3DL LUTs - **ObjectData\Shader.szs\Shader.bcsdr**
+* MK7 LUTs - **Common.szs\DFD3F577.bcres**
+* SM3DL LUTs - **ObjectData\Shader.szs\Shader.bcsdr**
 
 ![image](https://user-images.githubusercontent.com/13475262/188329721-16c79c75-1ddf-453f-ae26-d2ad04dc0502.png)
 
