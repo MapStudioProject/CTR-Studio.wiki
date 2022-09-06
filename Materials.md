@@ -61,6 +61,10 @@ Or you can type in the name manually.
 
 ### Wrap Modes (Mirror, Repeat)
 
+![image](https://user-images.githubusercontent.com/13475262/188522730-a80afac3-ba81-43c7-bf8d-e20e9cce87e8.png)
+
+Configures how the texture will wrap in the border of the UV box. Mirror will mirror the texture, clamp will clamp the last pixels used.
+
 ### UV Config
 
 ![image](https://user-images.githubusercontent.com/13475262/188328196-062ffedb-89b9-42a2-9e0b-604a6d45b252.png)
