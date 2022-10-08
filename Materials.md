@@ -144,7 +144,7 @@ These are look up tables used for configuring lighting.
 
 Many games will load the LUTs outside the file so if you are trying to preview them in MK7 or SM3DL, those are in seperate files. You can load external LUTs from other bcres/bch by putting them in the LUTs folder of the program.
 
-* MK7 LUTs - **RaceCommon.szs\DFD3F577.bcres**
+* MK7 LUTs - **RaceCommon.szs\DFD3F577.bcres** in STB or **LUT/common_lut.bclts** in EFE.
 * SM3DL LUTs - **ObjectData\Shader.szs\Shader.bcsdr**
 
 ![image](https://user-images.githubusercontent.com/13475262/188329721-16c79c75-1ddf-453f-ae26-d2ad04dc0502.png)
