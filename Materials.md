@@ -220,7 +220,7 @@ Inputs include lighting, shading, textures, and previous stages.
 A stage stores a set of inputs **A**, **B** and **C** which get used in a function. These inputs range from textures, shading, lighting and colors.
 This example I multiply texture times the model shading. 
 
-A stage combines multiple functions togeter.
+A stage combines multiple functions together.
 
 ![image](https://user-images.githubusercontent.com/13475262/188334161-29415f70-c08b-46be-8c3f-f565bff7f69d.png)
 
