@@ -40,7 +40,7 @@ Each type will have varying results. **Rgba8** will give out uncompressed result
 | RGBA8 | No loss in quality. Very big file size. | :white_check_mark:  |
 | RGB8 | No loss in quality.  Very big file size. | :x:|
 | RGB565 | Better results than rgb555.   | :x: |
-| RGB555_1 | Better results than rgba4.  | :x: |
+| RGB555_1 | Better results than rgba4.  | :white_check_mark:  (1 bit alpha) |
 | RGBA_4 | Half the size of rgba8. May give varying results.  | :white_check_mark:  |
 | HiLO8| Red Green channel format. | :x: |
 
