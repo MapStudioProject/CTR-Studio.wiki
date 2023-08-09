@@ -259,3 +259,28 @@ This is a feature that allows you to save the previous stage to use later.
 ![image](https://user-images.githubusercontent.com/13475262/188332119-ec7b55ce-e5c3-42d4-bde5-c652ff0b0e62.png)
 
 Color is made up of red, green and alpha channels. You can switch between red, green, blue and alpha (transparent) channels.
+
+## Fresnel Guide
+
+![image](https://github.com/MapStudioProject/CTR-Studio/assets/13475262/ad8dd0ad-43be-4de8-b974-d8400c3cf31d)
+
+If you want glow around your model like this, first go to the LUT tab.
+
+![image](https://github.com/MapStudioProject/CTR-Studio/assets/13475262/ac5d49d1-4261-41aa-bf2e-89f1362e0953)
+
+Make sure the layer config includes fresnel. If it does not, keep changing until one does with desired effects.
+
+Then select the LUT to use. 
+
+Lastly use the PixelL alpha channel in the stage tab which will display fresnel
+
+![image](https://github.com/MapStudioProject/CTR-Studio/assets/13475262/ba086984-9075-4639-b782-1f0e283b6f1d)
+
+You want it to add to the previous stage to show the glow above.
+
+![image](https://github.com/MapStudioProject/CTR-Studio/assets/13475262/b41cff06-d255-4175-9fd9-3aeabec4b03c)
+
+If desired, you can multiply a color to PixelL alpha to control the fresnel color.
+
+![image](https://github.com/MapStudioProject/CTR-Studio/assets/13475262/6ecdddf2-aae6-4cf1-a26b-c80dd9b5a459)
+
