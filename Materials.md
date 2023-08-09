@@ -282,5 +282,4 @@ You want it to add to the previous stage to show the glow above.
 
 If desired, you can multiply a color to PixelL alpha to control the fresnel color.
 
-![image](https://github.com/MapStudioProject/CTR-Studio/assets/13475262/6ecdddf2-aae6-4cf1-a26b-c80dd9b5a459)
-
+![image](https://github.com/MapStudioProject/CTR-Studio/assets/13475262/73c70143-e7fa-45fd-b2ec-796da479dce1)
