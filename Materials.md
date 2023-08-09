@@ -270,7 +270,7 @@ If you want glow around your model like this, first go to the LUT tab.
 
 Make sure the layer config includes fresnel. If it does not, keep changing until one does with desired effects.
 
-Then select the LUT to use. Also make sure primary color is selected. Secondary can be toggled for specular if needed.
+Then select the LUT to use. Also make sure **fresnel primary** is selected. **Fresnel secondary** can be toggled for specular if needed.
 
 Lastly use the PixelL alpha channel in the stage tab which will display fresnel
 
